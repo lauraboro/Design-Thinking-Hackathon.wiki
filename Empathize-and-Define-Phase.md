@@ -10,4 +10,6 @@ Down below you can find our products for the phases "Empathize and Define".
 
 ## Problem Definition
 ### DIY Problem Definition
+![Design Thinking Workshop - Frame 1](https://github.com/user-attachments/assets/6f239f60-b670-48d8-becb-6bdbe9ba51ee)
+
 ### Problem Definition 5 W's
