@@ -1,5 +1,6 @@
 Down below you can find our products for the phases "Empathize and Define".
-Requirements:
+
+**Requirements**:
 - DIY problem definition 5WH
 - at least 2 products for the phase "Emphatize and Define"
 
