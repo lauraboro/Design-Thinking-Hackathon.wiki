@@ -5,7 +5,7 @@ Backend: Php Laravel
 
 Frontend:
 
-Scanner:
+Scanner: Python
 ## Link to Repos
 ## Use-Case Diagram
 ## Activity Diagram
