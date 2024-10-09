@@ -3,7 +3,7 @@ This page provides an overview of our technical solution.
 ## Overview Tech Stack
 Backend: Php Laravel
 
-Frontend:
+Frontend: Plain Js, Html and Css
 
 Scanner: Python
 ## Link to Repos
