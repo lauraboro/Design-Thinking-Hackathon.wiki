@@ -19,3 +19,7 @@ Scanner: Python
 
 ## Activity Diagram
 ![activitydiagram](https://github.com/user-attachments/assets/c6cef2d0-712d-4862-b259-524ea3030e27)
+
+## Component Diagram
+![component diagram](https://github.com/user-attachments/assets/f2211265-9038-4e72-8534-ed0c3cdb316c)
+
